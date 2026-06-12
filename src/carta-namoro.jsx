@@ -166,9 +166,9 @@ export default function CartaDeNamero() {
     if (!naoRef.current) return;
     const btnW = naoRef.current.offsetWidth || 110;
     const btnH = naoRef.current.offsetHeight || 48;
-    const maxX = window.innerWidth - btnW - 16;
-    const maxY = window.innerHeight - btnH - 16;
-    setNaoPos({ x: Math.random() * maxX, y: Math.random() * maxY });
+    const maxX = window.innerWidth/2;
+    const maxY = window.innerHeight/2;
+    setNaoPos({ x: Math.random() * maxX + 0.1, y: Math.random() * maxY + 0.1 });
   }
 
   if (accepted) {
@@ -333,7 +333,6 @@ export default function CartaDeNamero() {
 
                 <button
                   ref={naoRef}
-                  onMouseEnter={moveNaoButton}
                   onClick={moveNaoButton}
                   style={{
                     display:"flex",alignItems:"center",gap:"10px",padding:"14px 28px",
