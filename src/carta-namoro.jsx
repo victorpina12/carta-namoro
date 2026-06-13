@@ -230,7 +230,7 @@ export default function CartaDeNamero() {
         }}>Para o príncipe mais lindo</h1>
         <p style={{ color:"#FFB3C1", fontSize:"clamp(1rem,3vw,1.4rem)", marginTop:"1.2em",
           fontFamily:"'Lato',sans-serif", fontWeight:300, letterSpacing:"0.08em", zIndex:1 }}>
-          {"(Edinaldo Ponce de Leão.."}
+          {"(Edinaldo Ponce de Leão Filho.."}
         </p>
 
         <div style={{ width:"100%",maxWidth:"780px",height:"640px",position:"relative",marginTop:"28px" }}>
